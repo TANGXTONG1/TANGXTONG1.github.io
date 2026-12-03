@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>床边人像 · 投影光型</title>
+<style>
+  * { box-sizing: border-box }
+  html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #000; color: #ddd8cf }
+  body { font: 14px/1.4 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif }
+  [hidden] { display: none !important }
+  button { font: inherit }
+  #stage { position: fixed; inset: 0; display: block; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; outline: 0; background: #000; color: #000; -webkit-tap-highlight-color: transparent; touch-action: manipulation }
+  #stage img { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; user-select: none; -webkit-user-drag: none }
+  body.clean, body.clean #stage { cursor: none }
+  #panel { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); max-height: calc(100% - 20px); overflow-y: auto; padding: 12px 14px 9px; background: #191816; border: 1px solid #504b44; border-radius: 12px; box-shadow: 0 3px 16px #0005 }
+  .row, .group { display: flex; flex-wrap: wrap; align-items: center; gap: 5px }
+  .row { column-gap: 10px; row-gap: 7px }
+  .group + .group { padding-left: 10px; border-left: 1px solid #4e4942 }
+  .row button { white-space: nowrap; border: 1px solid transparent; color: #dedbd5; background: #2b2926; border-radius: 5px; padding: 7px 10px; min-height: 35px; cursor: pointer }
+  .row button:hover, .row button:focus-visible { border-color: #b4a58e }
+  .row button[aria-pressed="true"] { color: #ffead1; border-color: #b29a7c; background: #494037 }
+  .row #fullscreen { color: #29251f; background: #d5c4ab; font-weight: 600 }
+  #help, #error { display: block; margin: 8px 0 0; font-size: 12px; color: #bcb5ab }
+  #error { color: #f4d6ad }
+  .mobile-help { display: none }
+  .sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+  @media (max-width: 820px) {
+    #panel { width: 470px }
+    .row { gap: 7px 12px }
+    .group + .group { padding-left: 0; border: 0 }
+  }
+  @media (max-width: 530px), (pointer: coarse) {
+    #panel { padding: 11px; bottom: max(9px, env(safe-area-inset-bottom)); width: max-content }
+    .row button { padding: 7px 9px; min-height: 40px }
+    .mobile-help { display: inline }
+    .key-help { display: none }
+  }
+</style>
+</head>
+<body>
+<button id="stage" type="button" aria-label="隐藏或显示投影控制" aria-controls="panel" aria-expanded="true">
+  <img id="slide" alt="" draggable="false">
+</button>
+<section id="panel" aria-label="投影控制">
+  <div class="row">
+    <div class="group" role="group" aria-label="光型">
+      <button type="button" data-pattern="window-soft">柔窗光</button>
+      <button type="button" data-pattern="window-grid">细窗格</button>
+      <button type="button" data-pattern="light-pool">柔边光斑</button>
+    </div>
+    <div class="group" role="group" aria-label="光色">
+      <button type="button" data-tone="warm">暖白</button>
+      <button type="button" data-tone="white">纯白</button>
+    </div>
+    <div class="group" role="group" aria-label="投影校准">
+      <button type="button" id="align" title="G · 对位或返回">对位</button>
+      <button type="button" id="black" title="B · 黑场或恢复">黑场</button>
+    </div>
+    <div class="group" role="group" aria-label="放映">
+      <button type="button" id="fullscreen" title="F · 全屏或退出">全屏放映</button>
+      <button type="button" id="dismiss">隐藏控制</button>
+    </div>
+  </div>
+  <p id="help"><span class="key-help">← → 换图　W 换色　B 黑场 / 恢复　G 对位　F 全屏　Esc 退出　·　点击画面调出控制</span><span class="mobile-help">轻点画面可收起或调出控制。再点一次「黑场」或「对位」可返回。</span></p>
+  <p id="error" role="alert" hidden></p>
+</section>
+<p id="announcement" class="sr" aria-live="polite"></p>
+<script>
+(() => {
+  const patterns = ['window-soft', 'window-grid', 'light-pool'];
+  const tones = ['warm', 'white'];
+  const names = { 'window-soft':'柔窗光', 'window-grid':'细窗格', 'light-pool':'柔边光斑', warm:'暖白', white:'纯白' };
+  const query = new URLSearchParams(location.search);
+  const hash = new URLSearchParams(location.hash.slice(1));
+  const param = key => query.get(key) || hash.get(key);
+  let pattern = patterns.includes(param('pattern')) ? param('pattern') : patterns[0];
+  let tone = tones.includes(param('tone')) ? param('tone') : tones[0];
+  let aligned = false;
+  let blacked = false;
+  const stage = document.getElementById('stage');
+  const slide = document.getElementById('slide');
+  const panel = document.getElementById('panel');
+  const align = document.getElementById('align');
+  const black = document.getElementById('black');
+  const fullscreen = document.getElementById('fullscreen');
+  const error = document.getElementById('error');
+  const live = document.getElementById('announcement');
+  const patternButtons = Array.from(panel.querySelectorAll('[data-pattern]'));
+  const toneButtons = Array.from(panel.querySelectorAll('[data-tone]'));
+  const root = document.documentElement;
+  const requestFull = root.requestFullscreen || root.webkitRequestFullscreen;
+  const exitFull = document.exitFullscreen || document.webkitExitFullscreen;
+  const inFull = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+  const supportsFull = Boolean(requestFull) && document.fullscreenEnabled !== false && document.webkitFullscreenEnabled !== false;
+
+  function showPanel(show) {
+    panel.hidden = !show;
+    stage.setAttribute('aria-expanded', String(show));
+    document.body.classList.toggle('clean', !show);
+    if (!show) stage.focus({preventScroll: true});
+  }
+
+  function render() {
+    error.hidden = true;
+    const file = blacked ? 'blackout.png' : aligned ? 'alignment.png' : pattern + '-' + tone + '.png';
+    slide.style.visibility = blacked ? 'hidden' : 'visible';
+    if (slide.getAttribute('src') !== file) slide.setAttribute('src', file);
+    for (const button of patternButtons) button.setAttribute('aria-pressed', String(!aligned && !blacked && pattern === button.dataset.pattern));
+    for (const button of toneButtons) button.setAttribute('aria-pressed', String(tone === button.dataset.tone));
+    align.setAttribute('aria-pressed', String(aligned && !blacked));
+    black.setAttribute('aria-pressed', String(blacked));
+    live.textContent = blacked ? '黑场' : aligned ? '对位图' : names[pattern] + '，' + names[tone];
+  }
+
+  function setPhoto(nextPattern, nextTone) {
+    pattern = nextPattern;
+    tone = nextTone;
+    aligned = false;
+    blacked = false;
+    render();
+  }
+  function toggleAlign() {
+    aligned = !aligned || blacked;
+    blacked = false;
+    render();
+    showPanel(false);
+  }
+  function toggleBlack() {
+    blacked = !blacked;
+    render();
+    showPanel(false);
+  }
+  function fullChange() {
+    fullscreen.textContent = inFull() ? '退出全屏' : '全屏放映';
+    showPanel(!inFull());
+  }
+  async function toggleFull() {
+    if (!supportsFull) {
+      showPanel(false);
+      return;
+    }
+    try {
+      if (inFull()) await exitFull.call(document);
+      else await requestFull.call(root);
+    } catch {
+      showPanel(true);
+      error.textContent = '浏览器未进入全屏。可点「隐藏控制」继续放映。';
+      error.hidden = false;
+    }
+  }
+
+  slide.addEventListener('error', () => {
+    if (blacked) return;
+    showPanel(true);
+    error.textContent = '图片未载入。请把 PNG 和播放页放在同一文件夹。';
+    error.hidden = false;
+  });
+  stage.addEventListener('click', () => showPanel(panel.hidden));
+  document.getElementById('dismiss').addEventListener('click', () => showPanel(false));
+  for (const button of patternButtons) button.addEventListener('click', () => setPhoto(button.dataset.pattern, tone));
+  for (const button of toneButtons) button.addEventListener('click', () => setPhoto(pattern, button.dataset.tone));
+  align.addEventListener('click', toggleAlign);
+  black.addEventListener('click', toggleBlack);
+  fullscreen.addEventListener('click', toggleFull);
+  document.addEventListener('fullscreenchange', fullChange);
+  document.addEventListener('webkitfullscreenchange', fullChange);
+  document.addEventListener('keydown', ev => {
+    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    const key = ev.key.toLowerCase();
+    if (key === 'arrowright' || key === 'arrowleft') {
+      ev.preventDefault();
+      const i = patterns.indexOf(pattern);
+      setPhoto(patterns[(i + (key === 'arrowright' ? 1 : -1) + patterns.length) % patterns.length], tone);
+    } else if (key === 'escape') {
+      if (inFull() && exitFull) {
+        try { const result = exitFull.call(document); if (result) result.catch(() => showPanel(true)); }
+        catch { showPanel(true); }
+      } else showPanel(true);
+    } else if (!ev.repeat) {
+      if (key === 'b') toggleBlack();
+      else if (key === 'g') toggleAlign();
+      else if (key === 'w') setPhoto(pattern, tone === 'warm' ? 'white' : 'warm');
+      else if (key === 'f') toggleFull();
+    }
+  });
+  if (!supportsFull) fullscreen.hidden = true;
+  render();
+})();
+</script>
+</body>
+</html>
