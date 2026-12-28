@@ -1,0 +1,106 @@
+﻿原编号,旧标签,原网址,本机HTTP,正文字符数,去重后处理,说明
+S19,两猫家庭问两个版本区别,https://www.reddit.com/r/CatAdvice/comments/1ufvjc4/catlink_open_x/,200,6,未采用,响应异常或正文不足
+S20,同预算比电脑，担心返寄,https://www.reddit.com/r/GamingLaptops/comments/1ms5u8u/,200,6,未采用,响应异常或正文不足
+S21,进口无本地保修仍买了,https://www.reddit.com/r/GamingLaptops/comments/1phjdbb/hi_guys_what_do_yall_think_of_mechrevo_laptops/,200,6,未采用,响应异常或正文不足
+S22,内屏损伤与保修争议,https://www.v2ex.com/t/1153745,200,1137,采用 · 原件留档,按新版定位回查
+S26,SiiPet 更新后出现投诉,https://play.google.com/store/apps/details?id=com.linkric.siipetapp&hl=en&gl=us,200,5887,采用 · 原件留档,按新版定位回查
+S27,Uahpet 旧应用登录问题,https://play.google.com/store/apps/details?id=com.uahpet.connect&hl=en&gl=us,200,3624,采用 · 原件留档,按新版定位回查
+S28,Wickedbone 权限顾虑,https://play.google.com/store/apps/details?id=com.cheerble.zcq.wickedbone&hl=en&gl=us,200,5195,采用 · 原件留档,按新版定位回查
+S29,能区分哪只猫，能区分排泄类型吗,https://www.flyingv.cc/projects/36921/comments,200,6034,采用 · 原件留档,按新版定位回查
+S30,旧评论称满仓与感应异常,https://apps.apple.com/cn/app/catlink/id1407845134?see-all=reviews,200,3763,未采用,未作结论依据，保留原索引
+W02,机械革命 · 服务政策,https://mechrevo.com/cn/policy,200,1004,采用 · 原件留档,按新版定位回查
+W03,CATLINK · Open-X 单猫版,https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scooper-open-x-single-cat,429,18,未采用,响应异常或正文不足
+W04,拉芳家化半年报 p11,https://static.cninfo.com.cn/finalpage/2026-08-25/1225494961.PDF#page=11,200,284322,采用 · 原件留档,按新版定位回查
+W05,拉芳家化年报 p11–13,https://static.cninfo.com.cn/finalpage/2026-04-28/1225209704.PDF#page=11,200,340459,同件归到 A603630,与 A603630 同一文件，按具体页去重。
+W06,京拍档创始人访谈,https://www.pencilnews.cn/p/1084.html,403,33,未采用,响应异常或正文不足
+W07,慧辰股份年报 p14,https://static.cninfo.com.cn/finalpage/2026-04-18/1225120482.PDF#page=14,200,398916,同件归到 A688500,按新版定位回查
+W08,公牛集团年报 p13,https://static.cninfo.com.cn/finalpage/2026-04-30/1225265197.PDF#page=13,200,338248,同件归到 A603195,按新版定位回查
+W09,探路者半年报 p20,https://static.cninfo.com.cn/finalpage/2026-08-22/1225490649.PDF#page=20,200,403390,采用 · 原件留档,按新版定位回查
+W10,皇氏集团调研记录,https://static.cninfo.com.cn/finalpage/2026-07-02/1225407538.PDF,200,3087,未采用,未作结论依据，保留原索引
+W11,皇氏集团三季报 p4–6、10,https://static.cninfo.com.cn/finalpage/2026-10-27/1225623244.PDF,200,18494,同件归到 Q002329,按新版定位回查
+W12,壹网壹创半年报 p15–16、80,https://static.cninfo.com.cn/finalpage/2026-08-29/1225529067.PDF,200,308677,采用 · 原件留档,按新版定位回查
+W13,汉王 · 电纸书团队访谈,https://i.ifeng.com/c/8MJ8ddP8iUY,200,8473,采用 · 原件留档,按新版定位回查
+W14,汉王 · N10 二代发布,https://www.hanwang.com.cn/index.php?m=content&c=index&a=show&catid=66&id=389,404,363,未采用,访问失败，未作机型规格证据。
+W15,比戈 × 瀛和跑团,https://www.yinghelawyer.com/article/1709.html,200,1942,采用 · 原件留档,按新版定位回查
+W16,深圳拓扑 · 第三节佣金公式,https://www.tuoputech.com/knowledge/dtc-overseas-operation-k00434k1.html,200,8136,采用 · 原件留档,按新版定位回查
+W17,若凡 SEO · 月报样张,https://seoruofan.com/monthly-report/,200,9819,采用 · 原件留档,按新版定位回查
+W18,若聚凡星 · 业务和团队,https://seoruofan.com/about-ruofan/,200,11931,采用 · 原件留档,按新版定位回查
+W19,出海笔记 · 周报七张表,https://www.chuhaibiji.com/shopify-weekly-seven-business-reports/,200,6150,采用 · 原件留档,按新版定位回查
+W20,出海笔记 · 顾问分工,https://www.chuhaibiji.com/,200,2193,采用 · 原件留档,按新版定位回查
+W21,Travel Cat · 零售培训,https://wholesale.travelcatshop.com/pages/travel-cat-retailer-training-guide,200,11642,采用 · 原件留档,按新版定位回查
+W22,Keebio · Sinc Pre-Built,https://keeb.io/products/sinc-keyboard-pre-built,403,16,采用 · 网页复读,按新版定位回查
+W23,Milktooth · FAQ,https://milktooth.com/faq,403,16,采用 · 网页复读,按新版定位回查
+W24,汉王年报,https://static.cninfo.com.cn/finalpage/2026-03-28/1225045555.PDF,200,417451,同件归到 A002362,按新版定位回查
+W25,拓扑 · 创始人,https://www.tuoputech.com/about-us/,200,2964,采用 · 原件留档,按新版定位回查
+W26,若凡 · 咨询,https://seoruofan.com/contact/,200,5525,未采用,未作结论依据，保留原索引
+W27,探路者半年报 p22,https://static.cninfo.com.cn/finalpage/2026-08-22/1225490649.PDF#page=22,200,403390,同件归到 W09,与 W09 同一文件，按具体页去重。
+W28,SiiPet · 合作与支持入口,https://siipet.com/pages/contact-us,200,1997,采用 · 原件留档,按新版定位回查
+W29,Uahpet · 合作入口,https://www.uahpet.com/pages/contact,200,4360,未采用,未作结论依据，保留原索引
+W30,Cheerble · 商务入口,https://cheerble.com/pages/contact-us,200,6868,未采用,未作结论依据，保留原索引
+W31,Cheerble 另一应用,https://play.google.com/store/apps/details?id=com.cheerble.pet&hl=en&gl=us,200,2764,未采用,未作结论依据，保留原索引
+W32,CATLINK 美站 FAQ,https://www.catlinkus.com/pages/faq,200,44910,采用 · 原件留档,按新版定位回查
+W33,CATLINK 欧站指南,https://catlinkeu.com/pages/quick-guide,200,20606,采用 · 原件留档,按新版定位回查
+W34,Open-X 台湾项目,https://www.flyingv.cc/projects/36921/faqs,200,4457,采用 · 原件留档,按新版定位回查
+W35,CATLINK 创始人访谈,https://www.morketing.com/detail/27659,无响应,未取到,未采用,响应异常或正文不足
+W36,CATLINK 海外业务访谈,https://letschuhai.com/186479-2,200,4084,采用 · 原件留档,按新版定位回查
+W37,华住集团 · 运营模式,https://ir.hworld.com/,403,205,未采用,运营条款已换成港股集团年报。
+X01,蒙牛集团 · 调研供应商 2025–2026 框架竞谈,https://www.mengniu.com.cn/contact/detail/21095.html,200,12810,采用 · 原件留档,按新版定位回查
+X02,蒙牛集团 · 上述框架结果，2024.12,https://www.mengniu.com.cn/contact/detail/21893.html,200,3636,采用 · 原件留档,按新版定位回查
+X03,蒙牛集团 · 奶立方年度市场调研，2026.05,https://www.mengniu.com.cn/contact/detail/27379.html,200,12091,未采用,未作结论依据，保留原索引
+X04,东风柳汽 · 市场调研与咨询寻源，2026.10.26,https://etp.dfmc.com.cn/tzgg/001002/20261026/a929bdd9-1b44-46bc-8145-c6fae25dac86.html,200,1779,采用 · 原件留档,按新版定位回查
+X05,东风猛士 · 2026 车主口碑传播二次招标,https://etp.dfmc.com.cn/jyxx/004001/004001001/20260328/32a67137-4778-403b-8ad5-ed47e6b40787.html,200,7471,未采用,不同车企与不同标的，不能外推。
+X06,福州市文旅局 · 2026.04.27 成交公告,https://www.fuzhou.gov.cn/zgfzzt/czzj/qtzjxx/202604/t20260427_5314973.htm,无响应,未取到,未采用,公共服务项目不作为企业报价锚。
+X07,上海市文旅局 · 2025.03.05 成交公告,https://whlyj.sh.gov.cn/zbgg/20250305/2aa9cfe35dfa491fa29b9ef33fffcdf1.html,200,1075,未采用,游客抽样调查不作为商业采购可比价。
+X08,江中食疗 · 品牌介绍,https://www.jiangzhongshiliao.com/about/,200,585,采用 · 原件留档,按新版定位回查
+X09,公牛集团 · 2021 年度 ESG 报告，PDF 25,https://www.gongniu.cn/uploadfile/2022/1018/20221018022724958.pdf#page=25,200,146917,未采用,未作结论依据，保留原索引
+X10,公牛集团 · 供应商关系管理系统,https://srm.gongniu.cn/srm/login/login.jsp,200,251,未采用,未作结论依据，保留原索引
+X11,元气森林 · 电商干线物流供应商招募，2026.11.04,https://www.yuanqisenlin.com/news/proc-20261104-ecommerce-logistics.html,200,1254,采用 · 原件留档,按新版定位回查
+X12,自然堂集团 · 2024 可持续发展报告，PDF 48,https://www.chandogroup.com/uploads/upload/files/20251029/2bddefc87e49e405e03bec720d97642b.pdf#page=48,200,60235,采用 · 原件留档,按新版定位回查
+X13,瀛通通讯 · 2026 半年报第 10–11 页,https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-29/8370118c-903d-46b2-8e30-d5f0a0a7434c.PDF#page=11,200,269682,采用 · 原件留档,按新版定位回查
+X14,顶固五金 · 安装前信息确认,https://www.topstrong.cn/news/55.html,200,2068,采用 · 原件留档,按新版定位回查
+X15,广联达 AECOS · 账号资产中心,https://aecos.glodon.com/platform/basicServices,200,1796,采用 · 原件留档,按新版定位回查
+D01,海尔智家 2025 年年度报告,https://static.cninfo.com.cn/finalpage/2026-03-27/1225038336.PDF#page=4,200,447157,同件归到 A600690,按新版定位回查
+D02,海尔智家统仓 TC 公告,https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20260511/4b22dea7b3164752b7a7e311b2fc31b2.PDF#page=6,200,9803,采用 · 原件留档,按新版定位回查
+D03,海尔智家公告汇总,https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12024960&stockid=600690,200,234369,未采用,未作结论依据，保留原索引
+D04,美的集团 2025 年年度报告,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058109.PDF#page=5,200,11320,未采用,用巨潮合并报表 A000333。
+D05,美的集团财务报告,https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF#page=49,200,462296,同件归到 A000333,按新版定位回查
+D06,美的集团公告,https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12048854&stockid=000333,200,244922,未采用,未作结论依据，保留原索引
+D07,宁德时代年报,https://static.cninfo.com.cn/finalpage/2026-03-10/1225002247.PDF#page=1,200,15842,未采用,实为董事会工作报告。财务取 A300750。
+D08,宁德时代经营数据,https://static.cninfo.com.cn/finalpage/2026-06-16/1225373020.PDF#page=4,200,25,未采用,响应异常或正文不足
+D09,宁德时代公告,https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11987738,200,196896,未采用,未作结论依据，保留原索引
+D10,比亚迪 2025 年报,https://static.cninfo.com.cn/finalpage/2026-03-27/1225046995.PDF#page=41,200,501514,未采用,未作结论依据，保留原索引
+D11,比亚迪年度报告摘要,https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/27d23855-dac7-4cea-80b8-d0b7f59d5faf.PDF#page=2,200,12471,未采用,未作结论依据，保留原索引
+D12,比亚迪公告,https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12033348,200,13520,未采用,实为内部控制自我评价。财务取 A002594。
+D13,小米 2025 年报,https://static.cninfo.com.cn/finalpage/2026-04-28/1225226154.PDF#page=28,200,625614,采用 · 原件留档,按新版定位回查
+D14,小米 2025 业绩报道,https://cincodias.elpais.com/companias/2026-03-24/xiaomi-registra-ingresos-record-2025-gracias-a-los-coches-electricos-y-la-ia.html,404,2548,未采用,访问失败，小米取 D13。
+D15,腾讯 2025 年报,https://static.www.tencent.com/uploads/2026/03/18/559e5d480a4411165e6c7367d61fefbd.pdf#page=1,200,0,未采用,响应异常或正文不足
+D16,腾讯业绩资料,https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=5,200,0,未采用,响应异常或正文不足
+D17,腾讯业务分析资料,https://www.labook.cn/articles/f26be233c8aa/,200,200142,未采用,未作结论依据，保留原索引
+D18,拼多多投资者关系年报,https://investor.pddholdings.com/financial-information/annual-reports,403,250,未采用,响应异常或正文不足
+D19,拼多多 2025 年报镜像,https://www.moomoo.com/hans/news/notice/307171125/pdd-holdings-20-fy2025-annual-report,200,509,未采用,优先使用 SEC 的 PD 年报。
+D20,京东 2025 年报,https://ir.jd.com/zh-hant/node/11991/pdf#page=5,403,223,未采用,响应异常或正文不足
+D21,京东年度报告,https://static.cninfo.com.cn/finalpage/2026-04-16/1225112888.PDF#page=191,200,687423,采用 · 原件留档,按新版定位回查
+D22,海康威视 2025 年报,https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/982c4407-83a0-4334-b5c2-b079590ff1ad.PDF#page=87,200,465059,同件归到 A002415,按新版定位回查
+D23,海康威视公告,https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11926368&stockid=002415,200,4271,未采用,实为 1 月投资者关系活动记录。财务取 A002415。
+D24,中国移动 2025 年报,https://static.cninfo.com.cn/finalpage/2026-03-27/1225036280.PDF#page=21,200,271059,同件归到 A600941,按新版定位回查
+D25,中国移动集团新闻,https://www.10086.cn/aboutus/news/groupnews/index_detail_54698.html,200,55,未采用,响应异常或正文不足
+D26,中国电信 2025 年报,https://static.cninfo.com.cn/finalpage/2026-03-25/1225027317.PDF#page=6,200,29158,未采用,未作结论依据，保留原索引
+D27,国务院国资委相关报道,https://wap.sasac.gov.cn/n4470048/n35313464/n35346844/n35346859/c35387244/content.html,无响应,未取到,未采用,未用于企业决策。
+D28,安踏 2025 年业绩公告,https://ir.anta.com/en/news_detail.php?id=160710,200,8496,未采用,未作结论依据，保留原索引
+D29,安踏财务报告页面,https://ir.anta.com/en/financial_report_share.php,200,2322,未采用,未作结论依据，保留原索引
+D30,安踏 2025 中期业绩,https://ir.anta.com/sc/news_detail.php?id=153056,200,2653,未采用,未作结论依据，保留原索引
+D31,伊利 2025 年度业绩,https://www.yili.com/en/news/company/5244,403,0,未采用,响应异常或正文不足
+D32,伊利投资者关系,https://www.yili.com/en/investors,403,0,未采用,响应异常或正文不足
+D33,华润怡宝品牌监测调研公告,https://www.szecp.com.cn/first_cggg/2025-10-20/2103034.html,567,23,未采用,品牌监测公告本地受限，不将其条件移到电解质水项目。
+D34,华润怡宝舆情服务采购要求,https://www.bidcenter.com.cn/newscontent-453721501-1.html,200,6,未采用,响应异常或正文不足
+D35,东风柳汽品牌活动代理中标结果,https://etp.dfmc.com.cn/jyxx/004001/004001004/20260508/38b4a4ee-bb21-4ae5-b87b-235e0d77df4e.html,200,1092,采用 · 原件留档,按新版定位回查
+D36,TCL 聚采新品发布会传播专项,https://sup.tclmro.com/supplier/bid/bidShare.html?bidId=6692e15d89674f97b7ccea8ac4865a66,200,496,采用 · 协作回执,按新版定位回查
+D37,东风公司采购平台,https://etp.dfmc.com.cn/tzgg/001002/20260109/0e56f594-7a2b-456e-b22a-f4ee44b3bbcc.html,200,1276,未采用,未作结论依据，保留原索引
+D38,蒙牛社媒全案公告,https://www.mengniu.com.cn/contact/detail/26646.html,200,13419,未采用,未作结论依据，保留原索引
+D39,中国邮政集团公告,https://www.chinapost.com.cn/cn/report/2505/1445-1.htm,200,4725,未采用,未作结论依据，保留原索引
+D40,公开合作公告,https://m.bidcenter.com.cn/news-1-422382011.html,200,50,未采用,响应异常或正文不足
+D41,宁夏招标网公告,https://nx.bidcenter.com.cn/diqucontent-439059847-1.html,200,50,未采用,响应异常或正文不足
+D42,采招网公开采购信息,https://m.bidcenter.com.cn/news-1-365321704.html,200,50,未采用,响应异常或正文不足
+D43,公开询比采购公告,https://m.bidcenter.com.cn/news-1-459044233.html,200,50,未采用,响应异常或正文不足
+D44,东风汽车采购平台PDF,https://etp.dfmc.com.cn/dongfeng/687a86e6-c442-440d-9178-31a96207b9c2/e77018c9-aaeb-4e70-be01-1341f6fe4ba3/2026-2027%E5%B9%B4%E5%B2%9A%E5%9B%BE%E6%B1%BD%E8%BD%A6%E7%9B%B4%E8%90%A5%E9%97%A8%E5%BA%97%E5%BF%AB%E9%80%92%E6%9C%8D%E5%8A%A1%E9%9B%86%E9%87%87%E4%BE%9B%E5%BA%94%E5%95%86%E6%8B%9B%E5%8B%9F%E5%85%AC%E5%91%8A.pdf,200,1808,未采用,未作结论依据，保留原索引
+D45,东风汽车股份可持续发展报告,https://static.cninfo.com.cn/finalpage/2026-04-23/1225153466.PDF#page=35,200,125457,未采用,未作结论依据，保留原索引
